@@ -14,6 +14,8 @@ We can understand it simple as 3 steps and we're good to go.
 
 3. **Fragment Shader** : Run on every Fragments that have been rasterized above.
 
+We can call this process **A Draw Call**.
+
 Fully understanding rendering pipeline takes time, you can read more at links below.
 
 More at :
