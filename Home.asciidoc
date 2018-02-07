@@ -4,24 +4,26 @@ Later on there're some examples and optimizations that can be applied on mobile 
 
 # Tables of content
 =================
-    I. Basic rendering concept
-        1. Rendering Pipeline
-        2. Frame Debug In Unity
-        3. Simple Solid shader
-    II. Unity ShaderLab
-        1. Name
-        2. Properties
-        3. Subshader
-        4. Tags
-        5. Pass
-    III. Example        
-        1. Scrolling UV
-        2. Highlight with step
-        3. Random Number by Perlin Noise
-        4. Simple object go to black hole
-        5. Distord
-    IV. Optimize rendering
-        1. Overdraw
-        2. Batching
-        3. Atlas
-        4. Cached Image
+A. Basic rendering concept
+ * Rendering Pipeline
+ * Frame Debug In Unity
+ * Simple Solid shader
+B. Unity ShaderLab
+ * Name
+ * Properties
+ * Subshader
+ * Tags
+ * Pass
+C. Example        
+ * Scrolling UV
+ * Highlight with step
+ * Random Number by Perlin Noise
+ * Simple object go to black hole
+ * Distord
+D. Optimize rendering
+ * Ideal target for mobiles devices
+ * Profiling
+ * Overdraw
+ * Batching
+ * Atlas
+ * Cached Image
