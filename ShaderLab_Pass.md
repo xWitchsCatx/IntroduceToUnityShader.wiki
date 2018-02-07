@@ -45,3 +45,10 @@ Pass
 	ENDCG                               //end of cg program
 }
 ```
+
+One special syntax we don't usually see in C language is this
+```glsl
+float4 vertex : POSITION;
+```
+The POSITION here called semantics. The GPU has predefined slots for data so we much specify which slot you're going to use to each data pass. Even though we won't use for that purpose, for example : we use POSITION slot for uv data and vice versa. We can see all of the SEMANTIC [here](https://msdn.microsoft.com/en-us/library/windows/desktop/bb509647.aspx).
+
