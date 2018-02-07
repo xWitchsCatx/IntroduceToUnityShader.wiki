@@ -1,6 +1,6 @@
 # Render State
 
-When the GPU does the rendering job, It also has a lot of setting which we can call **Render State**.
+When the GPU does the rendering job, It also has a lot of setting which we can call **Render State**. We can see when each setting takes place in the rendering pipeline [here](https://www.khronos.org/opengl/wiki/Rendering_Pipeline_Overview).
 
 Example :
 ```glsl
