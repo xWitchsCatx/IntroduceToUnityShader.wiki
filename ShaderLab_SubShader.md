@@ -1,6 +1,12 @@
 # Subshader
 
+### Subshader format
+
 Each shader in Unity consists of one or more subshader. When Unity has to display a mesh, it will find the shader to use, and pick the first subshader that runs on the user’s graphics card.
+
+![Subshader](https://i.imgur.com/GWXetvm.png)
+
+### Control selecting subshader
 
 We can control how Unity choose subshader by setting LOD. Here's an example shader which later on we can set the maximum LOD by code.
 
