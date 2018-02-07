@@ -24,6 +24,7 @@ C. Example
 D. Optimize rendering
  * Ideal target for mobiles devices
  * Profiling
+ * Vertex Color for gradiant
  * Overdraw
  * Batching
  * Atlas
