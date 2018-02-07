@@ -1,13 +1,6 @@
-# Name
+# Name & Properties
 
-```glsl
-...
-Properties
-	{
-		_MainTex ("Texture", 2D) = "white" {}
-	}
-...
-```
+![Properties](https://i.imgur.com/FF6VNU2.png)
 
 Shader can have one or more parameters so you can change it dynamically. Those parameters will be shown on inspector.
 
