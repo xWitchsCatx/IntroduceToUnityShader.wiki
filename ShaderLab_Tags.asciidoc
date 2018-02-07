@@ -1,1 +1,14 @@
 # Tags
+
+A SubShader can have tags. It just likes game object's tags, it uses for grouping things.
+
+```glsl
+Tags { "RenderType"="Opaque" }
+```
+You can read all posible tags at the link below.
+
+### Common tag we use
+- RenderType : "Opaque" or "Transparent", useful when replacing shader.
+- RenderQueue : Specify the order that this subshader will be drawn.
+
+More at : https://docs.unity3d.com/Manual/SL-SubShaderTags.html
