@@ -1,0 +1,17 @@
+#Render State
+
+When the GPU does the rendering job, It also has a lot of setting which we can call **Render State**.
+
+```glsl
+Cull Off
+ZTest LEqual
+ZWrite On
+```
+
+### Common Setting
+- Cull
+- ZTest
+- ZWrite
+- Blend
+
+More at : https://docs.unity3d.com/Manual/SL-Pass.html
