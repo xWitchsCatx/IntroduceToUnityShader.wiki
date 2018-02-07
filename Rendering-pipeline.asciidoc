@@ -1,0 +1,5 @@
+# Rendering pipeline
+Below you'll find an abstract representation of all the stages of the graphics pipeline. Note that the blue sections represent sections where we can inject our own shaders.
+
+- ![aa](https://learnopengl.com/img/getting-started/pipeline.png)
+As you can see the graphics pipeline contains a large number of sections that each handle one specific part of converting your vertex data to a fully rendered pixel. We will briefly explain each part of the pipeline in a simplified way to give you a good overview of how the pipeline operates.
