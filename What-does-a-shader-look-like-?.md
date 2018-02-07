@@ -1,4 +1,4 @@
-This is a simple solid shader, take a look : ">
+This is a **solid shader**, take a look : ">
 
 And then we will go from top to bottom on next steps.
 
