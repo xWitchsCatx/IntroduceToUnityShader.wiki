@@ -42,6 +42,6 @@ Pass
 		fixed4 col = tex2D(_MainTex, i.uv);         //get color from texture at i.uv position
 		return col;                 //return that color
 	}
-	ENDCG
+	ENDCG                               //end of cg program
 }
 ```
