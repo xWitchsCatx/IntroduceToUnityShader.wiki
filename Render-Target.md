@@ -6,6 +6,10 @@ We use second camera render to a render target with only enemies and bloom effec
 
 After that we render it over the screen. It costs a lot so if you're on mobile, it's better don't render bloom texture every frame.
 
+![BloomSelected](https://i.imgur.com/K7OfzyB.gif)
+
+Below is just the modified bloom shader. Please see full context in project.
+
 ```glsl
 
 Shader "FlowerBloom" 
