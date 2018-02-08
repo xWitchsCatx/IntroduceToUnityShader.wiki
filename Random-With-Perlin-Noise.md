@@ -65,4 +65,4 @@ Shader "Unlit/TransNoiseY"
 }
 ```
 
-![PerlinNoise](https://i.imgur.com/rB12LAd.gif)
+![PerlinNoise](https://i.imgur.com/KOeuEq0.gif)
