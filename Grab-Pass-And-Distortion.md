@@ -1,6 +1,6 @@
 # Water Distortion
 
-This is a basic water distortion shader using Grab Pass.
+This is a basic water distortion shader using [Grab Pass](https://docs.unity3d.com/Manual/SL-GrabPass.html).
 
 ```glsl
 Shader "Unlit/WaterDistord"
