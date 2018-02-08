@@ -18,7 +18,7 @@ Every **triangle** that we draw has front and back face and we can specify if we
 Addition to color buffer, we have depth buffer which store current depth of the pixel. It uses for correctly rendering object order to camera. [Here](https://www.youtube.com/watch?v=yhwg_O5HBwQ) is a good video demonstrating how it works.
 
 ### Blend
-This use for rendering transparent image. In Opaque mode, if a new fragment color is returned, it will replace any color at that pixel. However, using blending can merge the color of the new fragment which the color currently in color buffer.
+This use for rendering transparent image. In Opaque mode, if a new fragment color is returned, it will replace any color at that pixel. However, using Blending can merge the color of the new fragment which the color currently in color buffer.
 [More](https://docs.unity3d.com/Manual/SL-Blend.html).
 #### Common Blend Mode
 - SrcAlpha OneMinusSrcAlpha : Alpha blending
