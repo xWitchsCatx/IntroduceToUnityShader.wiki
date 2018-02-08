@@ -33,7 +33,7 @@ Shader "Unlit/SolidZTestZWrite"
 			struct v2f
 			{
 				float2 uv : TEXCOORD0;
-                                float4 vertex : POSITION;
+                                float4 vertex : SV_POSITION;
 			};
 
 			sampler2D _MainTex;
