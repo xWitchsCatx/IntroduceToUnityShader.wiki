@@ -97,4 +97,4 @@ into
 i.uv.x += _Time.y;
 ```
 
-![BG](https://i.imgur.com/zQCjmbW.gifv)
+![BG](https://i.imgur.com/zQCjmbW.gif)
