@@ -271,4 +271,4 @@ Shader "Unlit/CircularProgression"
 
 ```
 
-![Circular](https://i.imgur.com/HfwmmmN.gif)
+![Circular](https://i.imgur.com/ImgPNFd.gif)
