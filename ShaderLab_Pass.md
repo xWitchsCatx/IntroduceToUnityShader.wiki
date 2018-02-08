@@ -4,7 +4,7 @@
 
 Finally, the execution section.
 
-There's some type of pass as well as how they're written. We're working with a regular pass and classic vertex and fragment shader (unlit shader) which useful in 2D game.
+There's some type of pass as well as how they're written. We're working with a regular pass and [classic vertex and fragment shader (unlit shader)](https://docs.unity3d.com/Manual/SL-VertexFragmentShaderExamples.html) which useful in 2D game.
 
 We can see a short explanation for our **solid shader** below.
 
