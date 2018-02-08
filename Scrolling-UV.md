@@ -67,6 +67,24 @@ Shader "Unlit/SolidZTestZWriteScroll"
 
 ```
 
+We can modify it a bit to take advantage of Unity texture tilling.
+
+change this
+```glsl
+i.uv.x += CameraPosX * _ScrollStrength;
+```
+
+into
+```glsl
+i.uv = float2((i.uv.x + PlayerX / _TexWidth * _ScrollSpeed), i.uv.y);
+```
+
+We just use a simple image
+![BasePlatform](https://i.imgur.com/7suZTcR.png)
+
+result in
+![Platform](https://i.imgur.com/LodTxyw.gif)
+
 **Or a background requires scroll over time**
 
 we change 
@@ -78,3 +96,5 @@ into
 ```glsl
 i.uv.x += _Time.y;
 ```
+
+![BG](https://i.imgur.com/zQCjmbW.gifv)
