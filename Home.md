@@ -1,4 +1,4 @@
-# Welcome to the WitchsCat's mobile game rendering wiki!
+# Welcome to the WitchsCat's mobile game wiki!
 
 This is a step by step guide for those who interested in writing Unity shaders for the first time.
 Later on there're some examples and optimizations that can be applied on mobile devices.
