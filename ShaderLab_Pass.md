@@ -26,7 +26,7 @@ Pass
 	struct v2f                         //fragment data struct
 	{
 		float2 uv : TEXCOORD0;     //uv of the texture
-                float4 vertex : POSITION;  //output vertex position
+                float4 vertex : SV_POSITION;  //output vertex position
 	};
 
 	sampler2D _MainTex;                //declaration of texture variable
