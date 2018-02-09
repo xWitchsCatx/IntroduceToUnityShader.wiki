@@ -29,7 +29,7 @@ Later on there're some examples and optimizations that can be applied on mobile 
  * [Procedural Branch](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Procedural-Tree-Branch)
 
 **E. Optimize rendering**
- * Ideal target for mobiles devices
+ * Getting Start in Optimization
  * Profiling
  * Vertex Color for gradiant
  * Overdraw
