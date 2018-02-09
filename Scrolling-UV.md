@@ -1,6 +1,8 @@
 # Scrolling UV
 
-Scroll UV happens quite often. 
+Scroll UV happens quite often. Note that you should change [texture wrap mode](https://docs.unity3d.com/ScriptReference/TextureWrapMode.html) to Repeat as below.
+
+![Repeat](https://i.imgur.com/eyhOuLM.png)
 
 **Maybe A platform game requires the map moving at different speed with main character.**
 
