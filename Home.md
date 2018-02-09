@@ -25,7 +25,9 @@ Later on there're some examples and optimizations that can be applied on mobile 
  * [Simple object go to black hole](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Simple-Vortex-Object)
  * [Grab Pass and Distorting](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Grab-Pass-And-Distortion)
 
-**D. Optimize rendering**
+**D. Miscellaneous**
+
+**E. Optimize rendering**
  * Ideal target for mobiles devices
  * Profiling
  * Vertex Color for gradiant
