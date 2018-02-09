@@ -1,6 +1,6 @@
 # Welcome to the WitchsCat's mobile game world!
 
-This is a step by step guide for those who interested in writing Unity shaders for the first time.
+First there is a step by step guide for those who interested in writing Unity shaders for the first time.
 Later on there're some examples and optimizations that can be applied on mobile devices.
 
 # Table of content
