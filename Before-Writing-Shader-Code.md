@@ -1,4 +1,4 @@
-# Example Shader In Game
+# Before Writing Shader Code
 
 This section is about shader that use in small mobile game which I found interesting.
 
