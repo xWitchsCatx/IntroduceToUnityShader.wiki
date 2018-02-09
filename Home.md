@@ -26,6 +26,7 @@ Later on there're some examples and optimizations that can be applied on mobile 
  * [Grab Pass and Distorting](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Grab-Pass-And-Distortion)
 
 **D. Miscellaneous**
+ * [Procedural Branch](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Procedural-Tree-Branch)
 
 **E. Optimize rendering**
  * Ideal target for mobiles devices
