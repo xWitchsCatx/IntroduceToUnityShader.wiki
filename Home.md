@@ -18,7 +18,8 @@ Later on there're some examples and optimizations that can be applied on mobile 
  * [Subshader](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/ShaderLab_SubShader)
  * [Pass](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/ShaderLab_Pass)
 
-**C. Example**       
+**C. Example**      
+ * [Before Writing Shader](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Before-Writing-Shader-Code) 
  * [Scrolling UV](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Scrolling-UV)
  * [Highlight with step](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Using-Step-instead-of-If)
  * [Random Number by Perlin Noise](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Random-With-Perlin-Noise)
