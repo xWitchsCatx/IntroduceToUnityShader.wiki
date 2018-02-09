@@ -30,9 +30,10 @@ Later on there're some examples and optimizations that can be applied on mobile 
 
 **E. Optimize rendering**
  * [Getting start in Optimization](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Getting-start-in-optimization)
- * Profiling
+ * Profiling 
  * Vertex Color for gradiant
- * Overdraw
  * Batching
  * Atlas
- * Cached Image
+ * Cached Render Target
+ * [Optimize Overdraw](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Optimize-Overdraw)
+ * Optimize Animation
