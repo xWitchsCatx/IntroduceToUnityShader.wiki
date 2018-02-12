@@ -21,3 +21,9 @@ public class ExampleClass : MonoBehaviour
 }
 ```
 
+### Some approaches to performance analysis
+* Verifying the target Script is present in the Scene the correct number of times by using t:<MonoBehavior> in Hierarchy.
+![TypeInHierarchy](https://i.imgur.com/vsWBxaa.png)
+* Minimizing ongoing code changes. If we have to add a lot of things to find out where is the problem, we should revert everything before making actually changes.
+* Minimizing internal distractions.
+* Minimizing external distractions.
