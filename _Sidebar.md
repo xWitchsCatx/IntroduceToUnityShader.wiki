@@ -24,7 +24,7 @@
 
 **E. Optimize rendering**
  * [Getting start in Optimization](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Getting-start-in-optimization)
- * Profiling 
+ * [Profiling](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Profiling)
  * Vertex Color for gradiant
  * Atlas & Batching
  * Cached Render Target
