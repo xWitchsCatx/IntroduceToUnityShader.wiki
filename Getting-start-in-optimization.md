@@ -18,6 +18,6 @@ Those numbers are just ideally about a small mobile game so it can run on a wide
 
 **2. When we got performance hit**
  * Use profiling to make sure what is the cause of the problem.
- * Make a cheaper version.
+ * Make a cheaper version, script as well as shader.
  
 More at : [Unity 2017 Optimization](https://www.amazon.com/Unity-2017-Game-Optimization-performance-ebook/dp/B076T4TW9G). This may outdate soon so we have to **keep us up to date**
