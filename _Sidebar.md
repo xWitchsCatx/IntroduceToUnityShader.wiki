@@ -17,7 +17,9 @@
  * [Random Number by Perlin Noise](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Random-With-Perlin-Noise)
  * [Simple object go to black hole](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Simple-Vortex-Object)
  * [Grab Pass and Distorting](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Grab-Pass-And-Distortion)
- * [Render Target](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Render-Target)
+ * [Render Target](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Render-Texture)
+   * [Change Background FX](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Change-Background-FX)
+   * [Customize Bloom Mobile](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Customize-Mobile-Bloom-for-selected-object)
 
 **D. Miscellaneous**
  * [Procedural Branch](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Procedural-Tree-Branch)
@@ -28,4 +30,3 @@
  * [Atlas & Batching](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Atlas-and-Batching)
  * [Optimize Overdraw](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Optimize-Overdraw)
  * Optimize Animation
- * Cached Render Target
