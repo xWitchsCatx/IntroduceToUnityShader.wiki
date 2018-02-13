@@ -3,6 +3,7 @@ We can read about Render Texture in Unity [here](https://docs.unity3d.com/Manual
 
 Let's take a look at the example of using render texture.
 
-*This example is made by NguyenChiThien(chithien.nguyen@gmail.com)*
+*Original code is made by NguyenChiThien(chithien.nguyen@gmail.com)*
 
-![RenderTarget](https://i.imgur.com/cRFkiDf.gif)
+![RenderTarget](https://i.imgur.com/SsGikpq.gif)
+
