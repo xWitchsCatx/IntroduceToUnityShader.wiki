@@ -37,4 +37,4 @@ Later on there're some examples and optimizations that can be applied on mobile 
  * [Profiling](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Profiling)
  * [Atlas & Batching](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Atlas-and-Batching)
  * [Optimize Overdraw](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Optimize-Overdraw)
- * Optimize Animation
+ * [Optimize Animation](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Optimize-Animation)
