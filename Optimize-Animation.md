@@ -5,7 +5,17 @@ There's many way we can make animation in Unity. We try to specify when to use e
 |Animation Types|Pros|Cons|
 |---------------|----|----|
 |BoneAnimation(Anima,Spine)|Allow mesh and Bone animation. Good for making character that has a lot of animation.|It's expensive either CPU calculation every frame or memory if we use baked animations.|
-|FrameByFrame|Good for animation that every frame is different.|Cost a lot of artist's time and effort.|
-|SimpleCodeAnimation|Good performance for simple animation.|Limited in variety.|
+|AnimationClip|FrameByFrame for complex movement.|Cost more than code animation.|
+|SimpleCodeAnimation|Good performance for simple movement.|Limited in variety.|
 
-Bone Animation
+#### Bone Animation
+
+![Bone](https://i.imgur.com/9TFCpFL.gif)
+
+#### AnimationClip
+
+![Clip](https://i.imgur.com/HBawHnf.gif)
+
+#### Code Animation
+
+![Code](https://i.imgur.com/Umg4QHX.gif)
