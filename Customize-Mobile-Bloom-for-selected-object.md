@@ -2,7 +2,7 @@
 
 In this example, we try to apply bloom effect but only for enemies.
 
-We use second camera render to a render target with only enemies and bloom effect.
+We use second camera render to a render texture with only enemies and bloom effect.
 
 After that we render it over the screen. It costs a lot so if you're on mobile, it's better don't render bloom texture every frame.
 
