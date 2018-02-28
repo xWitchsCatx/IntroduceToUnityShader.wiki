@@ -30,3 +30,4 @@
  * [Atlas & Batching](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Atlas-and-Batching)
  * [Optimize Overdraw](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Optimize-Overdraw)
  * [Optimize Animation](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Optimize-Animation)
+ * [Optimize Memory](https://github.com/xWitchsCatx/IntroduceToUnityShader/wiki/Optimize-Memory)
