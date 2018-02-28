@@ -1,6 +1,6 @@
 # Getting start in optimization
 
-## Ideally Target for Mobile Game
+## Ideally Target for Small Mobile Game
 
 Those numbers are just ideally about a small mobile game so it can run on a wide range of devices.
 
